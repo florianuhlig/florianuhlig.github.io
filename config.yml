@@ -1,0 +1,8 @@
+title: Florian Uhlig
+description: Persönliche Website
+lang: de
+theme: jekyll-theme-cayman
+
+# README nicht als eigene Seite veröffentlichen
+exclude:
+  - README.md
