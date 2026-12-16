@@ -6,17 +6,18 @@ Quellcode meiner persönlichen Website, gehostet mit GitHub Pages.
 
 ## Aufbau
 
-Die Seite wird mit [Jekyll](https://jekyllrb.com/) gebaut. Bei jedem Push auf `main`
-baut und veröffentlicht der GitHub-Actions-Workflow
-[`.github/workflows/jekyll-gh-pages.yml`](.github/workflows/jekyll-gh-pages.yml)
-die Seite automatisch.
+Die Seite wird mit [Jekyll](https://jekyllrb.com/) und dem Theme Cayman gebaut.
+Bei jedem Push auf `main` baut und veröffentlicht GitHub Pages die Seite automatisch.
+Mein Blog und die Hauptseite liegen auf [fuhlig.de](https://fuhlig.de).
 
 ```
 .
-├── _config.yml          # Titel, Beschreibung, Theme
+├── _config.yml          # Titel, Beschreibung, Theme, Navigation
+├── _layouts/default.html# eigenes Layout (Header mit Navigation, Footer)
 ├── index.md             # Startseite
-├── assets/css/          # eigene Style-Anpassungen
-└── .github/workflows/   # Build & Deployment
+├── ueber-mich.md        # Über mich
+├── 404.md               # Fehlerseite
+└── assets/css/          # eigene Style-Anpassungen
 ```
 
 ## Lokal entwickeln
@@ -48,7 +49,7 @@ Die Seite läuft dann unter http://localhost:4000 und lädt Änderungen automati
   Inhalt …
   ```
 
-- **Theme & Metadaten:** `_config.yml`
+- **Theme, Metadaten & Navigation:** `_config.yml` (Menüpunkte unter `nav:`)
 
 Änderungen committen und pushen – nach ein bis zwei Minuten sind sie live.
 Den Status siehst du im Tab **Actions**.

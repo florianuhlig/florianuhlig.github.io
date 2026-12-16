@@ -1,7 +1,22 @@
 title: Florian Uhlig
-description: Persönliche Website
+description: IT-Systemadministrator im Hosting · Rhein-Main
 lang: de
+url: https://florianuhlig.github.io
 theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-seo-tag
+
+# Navigation im Header (interne Seiten mit /, externe Links komplett)
+nav:
+  - title: Start
+    url: /
+  - title: Über mich
+    url: /ueber-mich/
+  - title: Blog
+    url: https://fuhlig.de/blog/
+  - title: fuhlig.de
+    url: https://fuhlig.de
 
 # README nicht als eigene Seite veröffentlichen
 exclude:
